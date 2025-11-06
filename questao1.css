@@ -1,0 +1,48 @@
+.container{
+    display: flex;
+    position: relative;
+    width: 400px;
+    height: 300px; 
+}
+
+.caixa1{
+    background-color: yellow;
+    display: flex;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.caixa2{
+    background-color: blue;
+    display: flex;
+    position: absolute;
+    width: 50%;
+    height: 70%;
+    z-index: 1;
+    top: 50px;
+    left: 22.5%;
+}
+
+.caixa3{
+    background-color: orange;
+    display: flex;
+    position: absolute;
+    width: 25%;
+    height: 35%;
+    z-index: 2;
+    top: 51.5%;
+    left: 22.5%;
+}
+
+.caixa4{
+    background-color: yellow;
+    display: flex;
+    position: absolute;
+    width: 12.5%;
+    height: 17.5% ;
+    z-index: 3;
+    top: 210px;
+    left: 140px;
+}
